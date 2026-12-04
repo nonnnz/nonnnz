@@ -24,7 +24,7 @@ I am a Computer Science student at **King Mongkut's University of Technology Nor
 
 ## 🛠 Coding Activity
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C838%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C838%20hrs%2043%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.12%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,20 +55,20 @@ Sunday                   103 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Markdown                 38 hrs 23 mins      ██████████░░░░░░░░░░░░░░░   38.50 % 
-Python                   21 hrs 33 mins      █████░░░░░░░░░░░░░░░░░░░░   21.62 % 
-Other                    19 hrs 23 mins      █████░░░░░░░░░░░░░░░░░░░░   19.45 % 
-TypeScript               7 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
-JSON                     7 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
+Markdown                 33 hrs 50 mins      ██████████░░░░░░░░░░░░░░░   39.76 % 
+Python                   17 hrs 44 mins      █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Other                    13 hrs 34 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
+JSON                     7 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
+TypeScript               6 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
 
 🔥 Editors: 
-Zed                      70 hrs 54 mins      ██████████████████░░░░░░░   71.10 % 
-Claude Code              15 hrs 9 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-VS Code                  13 hrs 39 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+Zed                      57 hrs 12 mins      █████████████████░░░░░░░░   67.23 % 
+Claude Code              15 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.73 % 
+VS Code                  12 hrs 47 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
 
 💻 Operating System: 
-Linux                    53 hrs 7 mins       █████████████░░░░░░░░░░░░   53.27 % 
-Mac                      46 hrs 36 mins      ████████████░░░░░░░░░░░░░   46.73 % 
+Linux                    43 hrs 44 mins      █████████████░░░░░░░░░░░░   51.41 % 
+Mac                      41 hrs 21 mins      ████████████░░░░░░░░░░░░░   48.59 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -88,7 +88,7 @@ Svelte                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nonnnz/nonnnz/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 23:29:22 UTC
+ Last Updated on 04/12/2026 02:38:11 UTC
 <!--END_SECTION:waka-->
 
 ---

@@ -24,7 +24,7 @@ I am a Computer Science student at **King Mongkut's University of Technology Nor
 
 ## 🛠 Coding Activity
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C854%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C856%20hrs%2040%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.12%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,21 +55,21 @@ Sunday                   103 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Markdown                 30 hrs 2 mins       █████████████░░░░░░░░░░░░   50.04 % 
-Python                   14 hrs 50 mins      ██████░░░░░░░░░░░░░░░░░░░   24.72 % 
-TypeScript               5 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
-Other                    2 hrs 53 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-JSON                     2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+Markdown                 22 hrs 24 mins      ███████████░░░░░░░░░░░░░░   45.79 % 
+Python                   11 hrs 47 mins      ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
+TypeScript               7 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
+Other                    2 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+JSON                     1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
 
 🔥 Editors: 
-Zed                      39 hrs 51 mins      █████████████████░░░░░░░░   66.40 % 
-VS Code                  12 hrs 31 mins      █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
-Claude Code              7 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
-Exec Wakatime            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Zed                      35 hrs 51 mins      ██████████████████░░░░░░░   73.29 % 
+Claude Code              6 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+VS Code                  6 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
+Exec Wakatime            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 💻 Operating System: 
-Mac                      30 hrs 50 mins      █████████████░░░░░░░░░░░░   51.38 % 
-Linux                    29 hrs 10 mins      ████████████░░░░░░░░░░░░░   48.62 % 
+Linux                    29 hrs 36 mins      ███████████████░░░░░░░░░░   60.51 % 
+Mac                      19 hrs 19 mins      ██████████░░░░░░░░░░░░░░░   39.49 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -89,7 +89,7 @@ Svelte                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nonnnz/nonnnz/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 10:39:59 UTC
+ Last Updated on 08/12/2026 12:31:42 UTC
 <!--END_SECTION:waka-->
 
 ---

@@ -24,28 +24,28 @@ I am a Computer Science student at **King Mongkut's University of Technology Nor
 
 ## 🛠 Coding Activity
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C867%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C872%20hrs%2052%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.12%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.09%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                60 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
-🌆 Daytime                125 commits         ██████░░░░░░░░░░░░░░░░░░░   25.93 % 
-🌃 Evening                162 commits         ████████░░░░░░░░░░░░░░░░░   33.61 % 
-🌙 Night                  135 commits         ███████░░░░░░░░░░░░░░░░░░   28.01 % 
+🌞 Morning                60 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+🌆 Daytime                125 commits         ███████░░░░░░░░░░░░░░░░░░   26.10 % 
+🌃 Evening                161 commits         ████████░░░░░░░░░░░░░░░░░   33.61 % 
+🌙 Night                  133 commits         ███████░░░░░░░░░░░░░░░░░░   27.77 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
-Tuesday                  94 commits          █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
-Wednesday                92 commits          █████░░░░░░░░░░░░░░░░░░░░   19.09 % 
-Thursday                 45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
-Friday                   56 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Saturday                 35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-Sunday                   103 commits         █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
+Monday                   57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
+Tuesday                  94 commits          █████░░░░░░░░░░░░░░░░░░░░   19.62 % 
+Wednesday                92 commits          █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+Thursday                 45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.39 % 
+Friday                   54 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+Saturday                 34 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+Sunday                   103 commits         █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
 ```
 
 
@@ -55,31 +55,31 @@ Sunday                   103 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Python                   14 hrs 22 mins      ███████░░░░░░░░░░░░░░░░░░   27.55 % 
-Markdown                 14 hrs 7 mins       ███████░░░░░░░░░░░░░░░░░░   27.05 % 
-TypeScript               7 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-Other                    5 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
-JSON                     5 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+Markdown                 12 hrs 13 mins      ███████░░░░░░░░░░░░░░░░░░   26.55 % 
+Python                   11 hrs 13 mins      ██████░░░░░░░░░░░░░░░░░░░   24.38 % 
+JSON                     5 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
+TypeScript               4 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.31 % 
+Other                    4 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
 
 🔥 Editors: 
-Zed                      36 hrs 17 mins      █████████████████░░░░░░░░   69.54 % 
-Claude Code              8 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
-VS Code                  7 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-Exec Wakatime            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Zed                      31 hrs 30 mins      █████████████████░░░░░░░░   68.43 % 
+Claude Code              10 hrs 23 mins      ██████░░░░░░░░░░░░░░░░░░░   22.55 % 
+VS Code                  4 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
+Exec Wakatime            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 💻 Operating System: 
-Linux                    31 hrs 39 mins      ███████████████░░░░░░░░░░   60.66 % 
-Mac                      20 hrs 31 mins      ██████████░░░░░░░░░░░░░░░   39.34 % 
+Linux                    31 hrs 11 mins      █████████████████░░░░░░░░   67.73 % 
+Mac                      14 hrs 51 mins      ████████░░░░░░░░░░░░░░░░░   32.27 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               8 repos             ███████░░░░░░░░░░░░░░░░░░   29.63 % 
-Python                   6 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
-HTML                     3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-Svelte                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+TypeScript               8 repos             ████████░░░░░░░░░░░░░░░░░   30.77 % 
+Python                   6 repos             ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+HTML                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+Svelte                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
 ```
 
 
@@ -89,7 +89,7 @@ Svelte                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nonnnz/nonnnz/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 13:51:42 UTC
+ Last Updated on 10/12/2026 16:04:47 UTC
 <!--END_SECTION:waka-->
 
 ---

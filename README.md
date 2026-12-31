@@ -55,20 +55,20 @@ Sunday                   159 commits         ███████░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Other                    6 hrs               ████████░░░░░░░░░░░░░░░░░   32.78 % 
-Markdown                 5 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   32.12 % 
-Python                   3 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
-Text                     1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-TypeScript               1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Markdown                 7 hrs 7 mins        ████████████░░░░░░░░░░░░░   48.64 % 
+Python                   3 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
+Other                    2 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
+TypeScript               1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+Text                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 27 mins      ████████████████░░░░░░░░░   62.59 % 
-Zed                      6 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   36.76 % 
-Antigravity              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Claude Code              10 hrs 29 mins      ██████████████████░░░░░░░   71.72 % 
+Zed                      4 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   27.47 % 
+Antigravity              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 💻 Operating System: 
-Linux                    14 hrs 37 mins      ████████████████████░░░░░   79.91 % 
-Mac                      3 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   20.09 % 
+Linux                    7 hrs 37 mins       █████████████░░░░░░░░░░░░   52.08 % 
+Mac                      7 hrs               ████████████░░░░░░░░░░░░░   47.92 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -88,7 +88,7 @@ Svelte                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nonnnz/nonnnz/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 08:46:40 UTC
+ Last Updated on 31/12/2026 08:43:48 UTC
 <!--END_SECTION:waka-->
 
 ---
